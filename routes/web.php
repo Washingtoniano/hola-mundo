@@ -6,5 +6,5 @@ Route::get('/', function () {
     return view('welcome');
 });
 Route::get('/hola-mundo', function () {
-    return view('welcome');
+    return view('hola-mundo');
 });
